@@ -49,6 +49,6 @@ with open("food_report.txt", "w") as file:
   file.write(f"Food Expense Report — generated: {current_date}\n")
   # One line per food expense, making sure to include a new line character:
   for item in food_items:
-    file.write(f"{item['date']} : {item['amount']}\n")
+    file.write(f"{item['date']} : ${item['amount']}\n")
   # Last line: 
   file.write(f"Total: $ {food_value:.2f}\n")
