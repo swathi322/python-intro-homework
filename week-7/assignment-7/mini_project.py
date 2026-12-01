@@ -1,14 +1,15 @@
 import os
 import csv
+import sys
 print(os.getcwd())
 
 input_path = "../data/expenses.csv"
 
 #Use os.path.exists() to verify that ../data/expenses.csv exists before opening it. If it doesn't, print an error message and stop.
 if not os.path.exists(input_path):
-    print("File not found")    
-else:
-    print("File is available.")
+    print("File not found")
+    sys.exit()    
+print("File is available.")
 
 #Read ../data/expenses.csv into a list of dictionaries using csv.DictReader.
 
@@ -41,4 +42,13 @@ print(f"Total amount spent on Food: ${food_value:.2f}")
 from datetime import datetime
 now = datetime.now()
 current_date = now.strftime("%B %d, %Y")
-print(f"Food Expense Report — generated: {current_date}")
+#print(f"Food Expense Report — generated: {current_date}")
+
+with open("food_report.txt", "w") as file:
+  # Write the first line
+  file.write(f"Food Expense Report — generated: {current_date}\n")
+  # One line per food expense, making sure to include a new line character:
+  for item in food_items:
+    file.write(f"{item['date']} {item['amount']}\n")
+  # Last line: 
+  file.write(f"Total: $ {food_value:.2f}\n")
