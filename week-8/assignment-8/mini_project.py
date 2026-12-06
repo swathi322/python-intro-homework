@@ -8,8 +8,8 @@ rows_attempted = 0
 try:
     with open (filepath, mode="r" , newline="", encoding="utf-8") as file:
 
-      #Read the ficsv.DictReader.
-        reader = csv.DictReader(file)le with 
+      #Read the file with csv.DictReader.
+        reader = csv.DictReader(file)
    
         for row_num, row in enumerate(reader, start=1):
           rows_attempted += 1
@@ -28,9 +28,9 @@ try:
 
             #Collect successfully parsed rows into a list of dictionaries.
             clean_data.append({
-              "name":": category,
-              "amoun name,
-              "categoryt": amount
+              "name": name,
+              "category": category,
+              "amount": amount
             })
           except ValueError:
             skipped_rows.append(f"Row{row_num}:  ValueError - could not convert '{row.get('amount','')}'to float")
@@ -40,7 +40,7 @@ try:
 except FileNotFoundError:
   print(f"Error: The file'{filepath}' was not found.")
   exit(1)
-  
+
   #Print a summary at the end:
 print("=== CSV Report ===")
 print(f"Rows attempted: {rows_attempted}")
