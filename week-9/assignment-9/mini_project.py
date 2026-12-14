@@ -13,8 +13,9 @@ def fetch_all_countries():
             "limit": 100,
             "offset": offset
         }
+        headers = {"Authorization": "Bearer your-key-here"}
         try:
-            response = requests.get(base_url, params=params, timeout=10)
+            response = requests.get(base_url, params=params, headers=headers, timeout=10)
             response.raise_for_status()
             data = response.json()
 
