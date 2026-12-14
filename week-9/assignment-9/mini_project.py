@@ -1,3 +1,4 @@
+import os
 import requests
 import sys
 
@@ -13,7 +14,8 @@ def fetch_all_countries():
             "limit": 100,
             "offset": offset
         }
-        headers = {"Authorization": "Bearer your-key-here"}
+        api_key = os.environ.get("RESTCOUNTRIES_API_KEY")
+        headers = {"Authorization": f"Bearer {api_key}"}
         try:
             response = requests.get(base_url, params=params, headers=headers, timeout=10)
             response.raise_for_status()
