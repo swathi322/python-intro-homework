@@ -1,56 +1,44 @@
-# python-intro-homework
+# Week 10 — Final Project Part I
 
-This is your homework repository for the Python Intro course. Each week you'll add your assignment here alongside starter data files provided by the course.
+This is the mandatory core of the two-week final project: fetch from a public API, transform JSON into structured Python, and wrap it in a CLI. No new syntax — students integrate Weeks 6-9 skills into their own project. Delivered in two phases (core program, then CLI) plus planning (Phase 0).
 
-## Repository Structure
+## API Used
+"https://restcountries.com" – Briefly explain what data you fetch from it (e.g., *OpenWeatherMap API for fetching current weather forecasts by city*).
 
+## Installation & Setup
+
+1. Navigate to the project directory:
+   ```bash
+   cd week-10/week-10-final-project
+   ```
+
+2. Install the required dependencies:
+   ```bash
+   # Replace with your actual install command, e.g.:
+   npm install
+   # OR
+   pip install -r requirements.txt
+   ```
+
+3. *(Optional)* Set up your API key if required:
+   ```bash
+   # Example: Create a .env file and add API_KEY=your_key_here
+   ```
+
+## How to Run
+
+Start the application using the following command:
+```bash
+# Replace with your actual run command, e.g.:
+node index.js
+# OR
+python main.py
 ```
-python-intro-homework/
-  week-1/
-    data/               ← starter files provided for you
-  week-2/
-    data/
-  ...
-  week-7/
-    data/
-      expenses.csv
-      notes.txt
-      students.csv
-    assignment-7/       ← your work goes here
-      warmup1.py
-      warmup2.py
-      ...
-```
 
-Each week's `data/` folder contains any files your assignments need — CSVs, text files, and other resources. **Do not edit files in `data/`.** Your work lives in your `assignment-[#]` folder. Blank folders have a `.gitkeep` — don't worry about deleting this, it's just a placeholder.
+## CLI Interactions
 
-## Your Workflow Each Week
+When you run the program, you can interact with it using the following prompts/commands:
 
-1. Pull the latest from `main` so you have the week's data files:
-   ```bash
-   git checkout main
-   git pull origin main
-   ```
-2. Create a new branch for the week's assignment:
-   ```bash
-   git checkout -b assignment-[#]
-   ```
-3. Create your working folder inside the week's folder:
-   ```bash
-   mkdir week-[#]/assignment-[#]
-   cd week-[#]/assignment-[#]
-   ```
-4. Write your code there. Reference data files using a relative path — for example:
-   ```python
-   with open("../data/expenses.csv", "r") as file:
-       ...
-   ```
-   The `..` moves up one level from your `assignment-[#]` folder to the `week-[#]` folder, then into `data/`. Each week's assignment instructions will show you the exact paths to use.
-
-5. Commit and push your branch, then open a pull request from `assignment-[#]` into `main`. Submit the PR link (not the repo link) in the LMS.
-
-## What to Submit
-
-Your pull request should contain only your `.py` files and any output files your programs generate (like `food_report.txt`). It should not include changes to files in `data/`.
-
-The PR URL should look like `github.com/your-username/python-intro-homework/pull/[number]`, *not the link to your repo homepage*.
+* **Menu Option 1 / Command A:** Describe what happens when the user selects or types this (e.g., *Prompts the user for a search term and displays matching results*).
+* **Menu Option 2 / Command B:** Describe the next interaction (e.g., *Allows the user to save an item to a favorites list*).
+* **Exit:** Describe how to quit the program (e.g., *Select "Exit" or press `Ctrl + C`*).
