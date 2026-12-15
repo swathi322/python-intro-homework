@@ -37,8 +37,13 @@ python main.py
 
 ## CLI Interactions
 
-When you run the program, you can interact with it using the following prompts/commands:
+Required CLI tool with argument-based behavior — accept input via input() prompts or argparse; implement at least one meaningful interaction (filter / lookup / compare); formatted output; unexpected input handled without crashing.
 
-* **Menu Option 1 / Command A:** Describe what happens when the user selects or types this (e.g., *Prompts the user for a search term and displays matching results*).
-* **Menu Option 2 / Command B:** Describe the next interaction (e.g., *Allows the user to save an item to a favorites list*).
-* **Exit:** Describe how to quit the program (e.g., *Select "Exit" or press `Ctrl + C`*).
+CLI arg parsing — argparse positional-vs-optional args and case-sensitive matching (.lower() both sides). Remind them input() is a valid, simpler choice; the filter/lookup/compare logic is identical either way.
+
+CLI Tool
+
+Accept at least one form of user input (via input() prompts or argparse arguments)
+Implement at least one meaningful interaction: filter by a field, look up a specific record, or compare two results
+Display results in a readable, formatted way
+Handle unexpected input without crashing
