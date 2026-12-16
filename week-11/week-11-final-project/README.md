@@ -83,4 +83,4 @@ Selecting **Option 3** generates `population_by_region.png`.
 ```
 ## video demo link
 project description, API used, how to run, CLI interactions, extension track, written explanation, and video demo link — all seven are required
-https://youtu.be/Yp5EiUROBow?is=fuNoi9nYqLNkgH36
+https://youtu.be/WANei0AYQe8?is=Wq8StLJ8E9RY6ysm
