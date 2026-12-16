@@ -81,3 +81,6 @@ Selecting **Option 3** generates `population_by_region.png`.
 ├── population_by_region.png    # Generated output chart (created after running Option 3)
 └── README.md                   # Project documentation
 ```
+## video demo link
+project description, API used, how to run, CLI interactions, extension track, written explanation, and video demo link — all seven are required
+https://youtu.be/Yp5EiUROBow?is=fuNoi9nYqLNkgH36
